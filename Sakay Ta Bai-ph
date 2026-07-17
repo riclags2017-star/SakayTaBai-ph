@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakay Ta Bai.ph • Download App</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        * { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        .ph-bg { 
+            background: linear-gradient(160deg, #0c4a6e 0%, #0891b2 25%, #fbbf24 55%, #f97316 80%, #dc2626 100%);
+            min-height: 100vh;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 30px rgba(251, 191, 36, 0.3);
+        }
+        .download-btn:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 40px rgba(251, 191, 36, 0.5);
+        }
+        
+        @keyframes float-ph {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        .float-ph { animation: float-ph 4s ease-in-out infinite; }
+        
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.5); }
+            50% { box-shadow: 0 0 0 20px rgba(251, 191, 36, 0); }
+        }
+        .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+        
+        .feature-item {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+        .feature-item:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-2px);
+        }
+        
+        .dark-text { color: #0f172a; }
+        .dark-text-muted { color: #475569; }
+        
+        @keyframes flag-wave {
+            0%, 100% { transform: rotate(-2deg) scale(1); }
+            50% { transform: rotate(2deg) scale(1.02); }
+        }
+        .flag-wave { animation: flag-wave 3s ease-in-out infinite; }
+        
+        /* Installation instructions */
+        .step-circle {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: #0f172a;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="ph-bg antialiased">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-xl border-b border-slate-200/50 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-gradient-to-br from-blue-600 via-yellow-400 to-red-600 rounded-2xl flex items-center justify-center text-2xl font-bold shadow-lg shadow-amber-500/20 float-ph flag-wave relative overflow-hidden">
+                    <span class="relative z-10">🇵🇭</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-extrabold dark-text">
+                        <span class="text-amber-600">Sakay Ta Bai</span><span class="text-amber-500">.ph</span>
+                    </h1>
+                    <p class="text-xs dark-text-muted font-medium">AI-Powered Travel • Philippines</p>
+                </div>
+            </div>
+            <a href="#download" class="text-sm bg-amber-400 hover:bg-amber-500 text-slate-950 px-4 py-2 rounded-full font-bold transition-all">
+                <i class="fas fa-download"></i> Download
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="max-w-4xl mx-auto px-6 py-12">
+        <div class="glass-card rounded-3xl p-8 md:p-12 text-center border border-white/10 shadow-2xl">
+            <!-- Flag Badge -->
+            <div class="inline-flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full border border-white/10 mb-6">
+                <span class="text-xl flag-wave">🇵🇭</span>
+                <span class="text-sm text-white font-medium">Made for Filipinos</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">
+                Plan Your Adventure <br />
+                <span class="text-amber-300">Across the Philippines</span>
+            </h1>
+            
+            <p class="text-lg text-white/80 max-w-2xl mx-auto mb-8">
+                AI-powered route planning for 42,000+ barangays. 
+                Real-time traffic, multi-modal transport, and island-ready travel.
+            </p>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-3 gap-4 max-w-md mx-auto mb-8">
+                <div class="bg-white/10 rounded-2xl p-3 border border-white/5">
+                    <div class="text-2xl font-bold text-amber-300">42K+</div>
+                    <div class="text-[10px] text-white/60 uppercase tracking-wider">Destinations</div>
+                </div>
+                <div class="bg-white/10 rounded-2xl p-3 border border-white/5">
+                    <div class="text-2xl font-bold text-amber-300">98%</div>
+                    <div class="text-[10px] text-white/60 uppercase tracking-wider">Accuracy</div>
+                </div>
+                <div class="bg-white/10 rounded-2xl p-3 border border-white/5">
+                    <div class="text-2xl font-bold text-amber-300">Free</div>
+                    <div class="text-[10px] text-white/60 uppercase tracking-wider">No cost</div>
+                </div>
+            </div>
+            
+            <!-- Download Button -->
+            <div id="download" class="relative">
+                <div class="absolute inset-0 bg-amber-400/20 blur-2xl rounded-full"></div>
+                <a href="/SakayTaBai.apk" 
+                   class="download-btn relative inline-flex items-center gap-4 px-10 py-5 rounded-3xl text-slate-950 font-bold text-xl transition-all pulse-glow">
+                    <i class="fas fa-download text-2xl"></i>
+                    <span>Download APK</span>
+                    <span class="text-xs bg-slate-950/10 px-3 py-1 rounded-full font-medium">v1.0</span>
+                </a>
+                <p class="text-xs text-white/50 mt-3">Android 7.0+ • 15 MB • Free</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features -->
+    <div class="max-w-4xl mx-auto px-6 pb-12">
+        <div class="glass-card rounded-3xl p-8 border border-white/10 shadow-2xl">
+            <h2 class="text-2xl font-bold text-white text-center mb-8">
+                <i class="fas fa-star text-amber-400"></i> Why Sakay Ta Bai.ph?
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="feature-item rounded-2xl p-4 flex items-start gap-3">
+                    <div class="w-10 h-10 bg-amber-400/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-robot text-amber-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-semibold">AI-Powered Routes</h3>
+                        <p class="text-white/60 text-sm">Smart predictions for fastest routes</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item rounded-2xl p-4 flex items-start gap-3">
+                    <div class="w-10 h-10 bg-emerald-400/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-bolt text-emerald-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-semibold">Real-Time Traffic</h3>
+                        <p class="text-white/60 text-sm">Live updates from Google Maps</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item rounded-2xl p-4 flex items-start gap-3">
+                    <div class="w-10 h-10 bg-purple-400/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-route text-purple-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-semibold">Multi-Modal Transport</h3>
+                        <p class="text-white/60 text-sm">Jeepney, bus, train, ferry, walk</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item rounded-2xl p-4 flex items-start gap-3">
+                    <div class="w-10 h-10 bg-rose-400/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-shield-alt text-rose-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-semibold">Privacy-First</h3>
+                        <p class="text-white/60 text-sm">No data stored • Your routes stay private</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Installation Instructions -->
+    <div class="max-w-4xl mx-auto px-6 pb-12">
+        <div class="glass-card rounded-3xl p-8 border border-white/10 shadow-2xl">
+            <h2 class="text-2xl font-bold text-white text-center mb-8">
+                <i class="fas fa-mobile-alt text-amber-400"></i> How to Install
+            </h2>
+            
+            <div class="space-y-4 max-w-lg mx-auto">
+                <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                    <div class="step-circle">1</div>
+                    <div>
+                        <p class="text-white font-medium">Download the APK</p>
+                        <p class="text-white/60 text-sm">Click the Download button above</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                    <div class="step-circle">2</div>
+                    <div>
+                        <p class="text-white font-medium">Enable Unknown Sources</p>
+                        <p class="text-white/60 text-sm">Settings → Security → Unknown Sources</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                    <div class="step-circle">3</div>
+                    <div>
+                        <p class="text-white font-medium">Install & Open</p>
+                        <p class="text-white/60 text-sm">Tap the APK file and install</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-6 text-center text-xs text-white/40 max-w-4xl mx-auto px-6">
+        <div class="flex flex-wrap justify-center gap-4">
+            <span>© 2026 Sakay Ta Bai.ph</span>
+            <span>•</span>
+            <span>🌴 Made with ❤️ in the Philippines</span>
+            <span>•</span>
+            <span class="flex items-center gap-1">
+                <i class="fas fa-envelope text-amber-400/50"></i>
+                <a href="mailto:riclags2017@gmail.com" class="text-white/40 hover:text-white/70 transition-colors">Contact</a>
+            </span>
+        </div>
+        <p class="mt-2 text-[10px] text-white/20">
+            Sakay Ta Bai.ph is not affiliated with Google Maps. All rights reserved.
+        </p>
+    </footer>
+
+    <script>
+        // Track downloads
+        document.querySelector('.download-btn')?.addEventListener('click', function(e) {
+            // Track download event (optional)
+            console.log('APK Download started');
+            
+            // You can add Google Analytics or custom tracking here
+            // Example: gtag('event', 'download', { 'app': 'SakayTaBai' });
+            
+            // Show a small feedback
+            const originalText = this.innerHTML;
+            this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Downloading...';
+            setTimeout(() => {
+                this.innerHTML = originalText;
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
